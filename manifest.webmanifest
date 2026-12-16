@@ -1,0 +1,22 @@
+{
+  "name": "Medidas de vibraciones",
+  "short_name": "Medidas vib.",
+  "description": "Procesado de medidas de vibraciones en subidas de vueltas: archivos UNV, RPM con o sin tacómetro, order tracking, espectros, mapas de color e informe.",
+  "lang": "es",
+  "id": "./",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#edf1f3",
+  "theme_color": "#0b6a86",
+  "icons": [
+    {"src": "icons/mv-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icons/mv-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icons/mv-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"},
+    {"src": "icons/mv.svg", "sizes": "any", "type": "image/svg+xml"}
+  ],
+  "file_handlers": [
+    {"action": "./index.html", "accept": {"application/x-medvib": [".medvib"]}},
+    {"action": "./index.html", "accept": {"application/x-unv": [".unv", ".uff"]}}
+  ]
+}
